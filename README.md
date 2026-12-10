@@ -89,7 +89,7 @@ As an open source hardware, schematics including part numbers and PCB layout fil
 
    For the very first install, as there is no firmware present, you will need to hold the button pressed while plugging in, once any version of the firmware has been installed, downloading can be done without pushing the button.
 
-   ##### [Web Installer Page](https://timj-code.github.io/universal_ac_controller)
+   ### [Web Installer Page](https://timj-code.github.io/universal_ac_controller)
 
 2. ### Clone and Compile (Custom code)
 
@@ -217,9 +217,11 @@ The user button let you to record an extra IR frame with the desired control inf
 | Two short flashes per second | The air conditioner is paired and the device is waiting to be connected to network. |
 | Breathing                    | Pairing and connection are complete; the device is in standby mode.                 |
 
-## Online Shop
+## Buy it from me directly
 
-eBay: https://ebay.io/m/6YApll
+By buying it from me directly, you help to keep this project going.
+
+eBay: https://ebay.io/m/4DnWSC
 
 Taobao: https://item.taobao.com/item.htm?ft=t&id=1101425747193
 
