@@ -207,21 +207,21 @@ The user button let you to record an extra IR frame with the desired control inf
 
 **Red LED**: IR transmitting indicator
 
-| Blue LED Behaviour           | Meaning                                                                             |
-| ---------------------------- | ----------------------------------------------------------------------------------- |
-| Steadily on                  | Factory state; the device has not yet been configured.                              |
-| Steadily off                 | Not powered or button double clicked (see above)                                    |
-| Rapid flashing               | Waiting to receive an infrared signal for air conditioner pairing.                  |
-| Slow flashing                | Establishing a network connection.                                                  |
-| One short flash per second   | The network is configured, but the air conditioner has not yet been paired.         |
+| Blue LED Behaviour           | Meaning                                                      |
+| ---------------------------- | ------------------------------------------------------------ |
+| Steadily on                  | Factory state; the device has not yet been configured.       |
+| Steadily off                 | Firmware not downloaded or button double clicked (see above) |
+| Rapid flashing               | Waiting to receive an infrared signal for air conditioner pairing. |
+| Slow flashing                | Establishing a network connection.                           |
+| One short flash per second   | The network is configured, but the air conditioner has not yet been paired. |
 | Two short flashes per second | The air conditioner is paired and the device is waiting to be connected to network. |
-| Breathing                    | Pairing and connection are complete; the device is in standby mode.                 |
+| Breathing                    | Pairing and connection are complete; the device is in standby mode. |
 
 ## Buy it from me directly
 
 By buying it from me directly, you help to keep this project going.
 
-eBay: https://ebay.io/m/4DnWSC
+eBay: https://ebay.io/m/K4w3DP
 
 Taobao: https://item.taobao.com/item.htm?ft=t&id=1101425747193
 
