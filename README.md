@@ -227,4 +227,7 @@ Taobao: https://item.taobao.com/item.htm?ft=t&id=1101425747193
 
 Tindie: https://www.tindie.com/products/44816/
 
-Australian & NZ orders will be shipped from Australia, other orders will ship from China.
+eBay orders will be shipped from Australia, other orders will be shipped from China.
+
+**I also welcome anybody to do resale or even fabricate their own PCB, if you would like to to that, please contact me for the wholesale price, weather you are doing resale or production, I'm happy to put the link to your online store below, as long as you keep the QR code or link to this Github page on the product.**
+
