@@ -57,19 +57,19 @@ Further more, the user experience of a Matter device is platform specific. Matte
 
 You have the option to install either of the ESPHome or Matter version, and you can re-flash the device to switch between them at any time. Choose your best fit. Below is a comparison table of the 2 systems and different platforms:
 
-| Platform                               | ESPHome Version                                                                                                                            | Matter Version                                                                          |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- |
-| Requirements                           | 2.4GHz Wifi, Home Assistant setup                                                                                                          | 2.4GHz WiFi, IPV6 enabled on LAN                                                        |
-| Home Assistant                         | Native support, best performance, extra user defined button to control a function of your choice (such as swing), works locally & remotely | Matter plug-in must be installed, Heating & Cooling mode only, works locally & remotely |
-| iPhone alone                           | n/a                                                                                                                                        | Works with Apple Home, Siri, controls your AC locally,(Phone must be at home)           |
-| iPhone with Home Pod or Apple TV       | n/a                                                                                                                                        | Can control your AC remotely                                                            |
-| Android phone alone                    | n/a                                                                                                                                        | n/a                                                                                     |
-| Android phone with Google Nest devices | n/a                                                                                                                                        | Works with Google Home, Google Assistant, Controls your AC locally & remotely           |
-| Phone with Alexa devices               | n/a                                                                                                                                        | Works with Alexa, controls your AC locally & remotely                                   |
-| Phone with Aqara App along             | n/a                                                                                                                                        | n/a                                                                                     |
-| Phone with Aqara  App + Aqara Hub      | n/a                                                                                                                                        | Works with Aqara, locally & remotely                                                    |
-| Phone with Tuya App                    | n/a                                                                                                                                        | Works with Tuya locally, no fan control, environment temp not shown correctly           |
-| Phone with Tuya App + Tuya Hub         | n/a                                                                                                                                        | Works with Tuya locally & remotely                                                      |
+| Platform                               | Matter Version                                               | ESPHome Version                                              |
+| -------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Requirements                           | 2.4GHz WiFi, IPV6 enabled on LAN                             | 2.4GHz Wifi, Home Assistant setup                            |
+| Home Assistant                         | Matter plug-in must be installed, Heating & Cooling mode only, works locally & remotely | Native support, best performance, extra user defined button to control a function of your choice (such as swing), works locally & remotely |
+| iPhone alone                           | Works with Apple Home, Siri, controls your AC locally,(Phone must be at home) |                                                              |
+| iPhone with Home Pod or Apple TV       | Can control your AC remotely                                 |                                                              |
+| Android phone alone                    | n/a                                                          |                                                              |
+| Android phone with Google Nest devices | Works with Google Home, Google Assistant, Controls your AC locally & remotely |                                                              |
+| Phone with Alexa devices               | Works with Alexa, controls your AC locally & remotely        |                                                              |
+| Phone with Aqara App along             | n/a                                                          |                                                              |
+| Phone with Aqara  App + Aqara Hub      | Works with Aqara, locally & remotely                         |                                                              |
+| Phone with Tuya App                    | Works with Tuya locally, no fan control, environment temp not shown correctly |                                                              |
+| Phone with Tuya App + Tuya Hub         | Works with Tuya locally & remotely                           |                                                              |
 
 ** Other platforms have not been tested. If you have tested this device with other platforms such as Samsung, please let me know the result.
 
@@ -231,3 +231,6 @@ eBay orders will be shipped from Australia, other orders will be shipped from Ch
 
 **I also welcome anybody to do resale or even fabricate their own PCB, if you would like to to that, please contact me for the wholesale price, weather you are doing resale or production, I'm happy to put the link to your online store below, as long as you keep the QR code or link to this Github page on the product.**
 
+Partner Shops:
+
+AliExpress: https://www.aliexpress.com/item/1005013841852344.html
